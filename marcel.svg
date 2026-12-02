@@ -14,6 +14,6 @@
   
   <!-- text-anchor="middle" ставит текст РОВНО по центру -->
   <text x="50%" y="65" text-anchor="middle" font-family="'Segoe Script', 'Brush Script MT', cursive" font-size="46" font-weight="700" fill="url(#g1)" filter="url(#glow1)">
-    I'm Marcel.
+    I'm Chez!
   </text>
 </svg>

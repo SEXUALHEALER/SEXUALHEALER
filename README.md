@@ -3,7 +3,6 @@
   <img src="./quote-top.svg" width="100%" alt="Quote" />
 <div align="center">
 <img width="736" height="527" alt="image" src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" />
-" />
 <div align="center">
 <!-- Контейнер с текстом по углам -->
   <div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%;">

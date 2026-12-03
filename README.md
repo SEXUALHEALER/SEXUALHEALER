@@ -2,7 +2,7 @@
   <!-- Цитата над фото -->
   <img src="./quote-top.svg" width="100%" alt="Quote" />
 <div align="center">
-  <table style="border: none; border-collapse: collapse; margin: 0 auto; width: 600px; max-width: 100%;">
+  <table style="border: none; border-collapse: collapse; margin: 0 auto; width: 200px; max-width: 100%;">
     <tr>
       <td style="
         background-image: url('./frame.png');

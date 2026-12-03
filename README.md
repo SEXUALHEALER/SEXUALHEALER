@@ -38,16 +38,19 @@
   <!-- Разделитель -->
   <hr style="border: 0; border-top: 1px solid #333; margin: 30px auto; max-width: 800px;">
 <div align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" 
-    width="100%" 
-    style="
-      border-radius: 12px; 
-      border: 3px solid #fceea7; 
-      padding: 10px; 
-      box-shadow: 0 0 20px rgba(252, 238, 167, 0.6), inset 0 0 10px rgba(252, 238, 167, 0.3);
-      background-color: #0a0a0a;
-    " 
-    alt="Artwork" 
-  />
+  <div style="
+    display: inline-block;
+    padding: 12px; 
+    border-radius: 16px; 
+    background-color: #0a0a0a;
+    border: 2px solid #e6e6a1; 
+    box-shadow: 0 0 15px #e6e6a1, inset 0 0 10px #e6e6a1;
+  ">
+    <img 
+      src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" 
+      width="100%" 
+      style="border-radius: 8px; display: block;" 
+      alt="Artwork" 
+    />
+  </div>
 </div>

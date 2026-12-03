@@ -2,26 +2,27 @@
   <!-- Цитата над фото -->
   <img src="./quote-top.svg" width="100%" alt="Quote" />
 <div align="center">
-  <table style="border: none; border-collapse: collapse; margin: 0 auto;">
+  <table style="border: none; border-collapse: collapse; margin: 0 auto; width: 600px; max-width: 100%;">
     <tr>
       <td style="
-        border: 3px solid #fceea7; 
-        border-radius: 16px; 
-        padding: 12px; 
-        background-color: #0a0a0a; 
-        box-shadow: 0 0 20px rgba(252, 238, 167, 0.6);
+        background-image: url('./frame.png');
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+        background-position: center;
+        padding: 45px 50px; 
         text-align: center;
       ">
         <img 
           src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" 
-          width="500" 
-          style="border-radius: 8px; display: block; max-width: 100%;" 
+          width="100%" 
+          style="display: block;" 
           alt="Artwork" 
         />
       </td>
     </tr>
   </table>
 </div>
+
 <div align="center">
 <!-- Контейнер с текстом по углам -->
   <div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%;">

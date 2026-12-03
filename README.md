@@ -2,7 +2,8 @@
   <!-- Цитата над фото -->
   <img src="./quote-top.svg" width="100%" alt="Quote" />
 <div align="center">
-<img width="1280" height="594" alt="image" src="https://github.com/user-attachments/assets/a4f3b8bc-f6ec-4e36-b794-b98a9935b893" />
+<img width="1280" height="594" alt="image" src="<img width="736" height="527" alt="image" src="https://github.com/user-attachments/assets/72a54985-2d69-43f7-b2d1-0e05b2399021" />
+" />
 <div align="center">
 <!-- Контейнер с текстом по углам -->
   <div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%;">

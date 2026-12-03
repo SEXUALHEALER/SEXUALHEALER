@@ -13,9 +13,6 @@
         text-align: center;
       ">
 <img width="736" height="527" alt="image" src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" />
-          style="display: block;" 
-          alt="Artwork" 
-        />
       </td>
     </tr>
   </table>

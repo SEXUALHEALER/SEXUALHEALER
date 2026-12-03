@@ -16,3 +16,18 @@
       " 
       alt="Artwork" 
     />
+<!-- золотая рамка поверх -->
+    <img 
+      src="./frame.png" 
+      style="
+        position: absolute; 
+        top: 0; 
+        left: 0; 
+        width: 100%; 
+        height: 100%; 
+        pointer-events: none; 
+      " 
+      alt="Frame" 
+    />
+  </div>
+</div>

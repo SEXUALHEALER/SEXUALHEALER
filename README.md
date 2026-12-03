@@ -2,7 +2,7 @@
   <!-- Цитата над фото -->
   <img src="./quote-top.svg" width="100%" alt="Quote" />
 <div align="center">
-  <table style="border: none; border-collapse: collapse; margin: 0 auto; width: 200px; max-width: 100%;">
+  <table style="border: none; border-collapse: collapse; margin: 0 auto; width: 600px; max-width: 100%;">
     <tr>
       <td style="
         background-image: url('./frame.png');
@@ -12,9 +12,7 @@
         padding: 45px 50px; 
         text-align: center;
       ">
-        <img 
-          src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" 
-          width="100%" 
+<img width="736" height="527" alt="image" src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" />
           style="display: block;" 
           alt="Artwork" 
         />

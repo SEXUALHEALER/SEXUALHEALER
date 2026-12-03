@@ -56,19 +56,3 @@
   </div>
   <!-- Разделитель -->
   <hr style="border: 0; border-top: 1px solid #333; margin: 30px auto; max-width: 800px;">
-  <!-- золотая рамка поверх -->
-    <img 
-      src="./frame.png" 
-      style="
-        position: absolute; 
-        top: 0; 
-        left: 0; 
-        width: 100%; 
-        height: 100%; 
-        pointer-events: none; 
-      " 
-      alt="Frame" 
-    />
-  </div>
-</div>
-

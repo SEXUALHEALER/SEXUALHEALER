@@ -37,7 +37,7 @@
         </a>
       </td>
       <td align="center" style="border: none;">
-        <a href="https://t.me/sundaycoquette" target="_blank">
+        <a href="https://t.me/chezksq" target="_blank">
           <img src="https://img.shields.io/badge/INFO-black?style=for-the-badge&logo=&logoColor=white&labelColor=0a0a0a&color=a9d3f2" alt="INFO" />
         </a>
       </td>

@@ -12,11 +12,13 @@
         box-shadow: 0 0 20px rgba(252, 238, 167, 0.6);
         text-align: center;
       ">
-        <img 
-          src="<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/0e99245f-9415-42f0-b904-9b62e1a1cea9" 
-          style="border-radius: 8px; display: block; max-width: 100%;" 
-          alt="Artwork" 
-        />
+      <div align="center">
+  <img 
+    src="https://github.com/user-attachments/assets/0e99245f-9415-42f0-b904-9b62e1a1cea9" 
+    style="border-radius: 8px; display: block; max-width: 100%; width: 600px;" 
+    alt="Artwork" 
+  />
+</div>
       </td>
     </tr>
   </table>

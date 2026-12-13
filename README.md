@@ -13,7 +13,7 @@
         text-align: center;
       ">
         <img 
-          src="https://github.com/user-attachments/assets/c35b6be7-cc35-44cb-a267-f8a7de5f0af7" 
+          src="<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/0e99245f-9415-42f0-b904-9b62e1a1cea9" />
           width="500" 
           style="border-radius: 8px; display: block; max-width: 100%;" 
           alt="Artwork" 

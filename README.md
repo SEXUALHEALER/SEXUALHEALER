@@ -6,7 +6,7 @@
     <tr>
       <div align="center">
   <img 
-    src="https://github.com/user-attachments/assets/cdedb270-0058-4f41-84ad-9ffc3b391387" 
+    src="https://github.com/user-attachments/assets/417d4ffd-f55f-4110-87fd-bbc5b1e180c0"
     alt="Artwork" 
   />
 </div>

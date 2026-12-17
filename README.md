@@ -14,7 +14,7 @@
       ">
       <div align="center">
   <img 
-    src="<img width="1671" height="941" alt="image" src="https://github.com/user-attachments/assets/cdedb270-0058-4f41-84ad-9ffc3b391387" />
+    src="https://github.com/user-attachments/assets/cdedb270-0058-4f41-84ad-9ffc3b391387" />
     style="border-radius: 8px; display: block; max-width: 100%; width: 600px;" 
     alt="Artwork" 
   />

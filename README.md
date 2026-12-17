@@ -4,14 +4,6 @@
 <div align="center">
   <table style="border: none; border-collapse: collapse; margin: 0 auto;">
     <tr>
-      <td style="
-        border: 3px solid #fceea7; 
-        border-radius: 16px; 
-        padding: 12px; 
-        background-color: #0a0a0a; 
-        box-shadow: 0 0 20px rgba(252, 238, 167, 0.6);
-        text-align: center;
-      ">
       <div align="center">
   <img 
     src="https://github.com/user-attachments/assets/cdedb270-0058-4f41-84ad-9ffc3b391387" 
